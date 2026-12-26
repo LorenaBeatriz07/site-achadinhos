@@ -1,6 +1,6 @@
 // ====== CONFIGURE AQUI ======
 const PLANILHA = "";  // cole o link CSV da sua Planilha Google (vazio = usa produtos.csv)
-const TIKTOK = "https://www.tiktok.com/@seuusuario";
+const TIKTOK = "https://www.tiktok.com/@achadinhosdalolo2027";
 // ============================
 const ICONES = {Cozinha:"🍳", "Beleza e Cuidado Pessoal":"💄", "Casa":"🏠", "Tecnologia":"💻", "Moda":"👜", "Ferramentas":"🛠️", "Brinquedos":"🧸", "Pet Shop":"🐶", "Esportes":"⚽", "Outros":"🛍️"};
 let lista = [], cat = "Todos";
